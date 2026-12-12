@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:27:07+09:00",
+  "updated_at": "2026-12-13T08:28:19+09:00",
   "items": [
     {
       "name": "アリちゃん",
@@ -22,8 +22,8 @@
     {
       "name": "クマバチちゃん",
       "service": "Gemini",
-      "used_percent": null,
-      "reset": "前払い済み"
+      "used_percent": 0.0,
+      "reset": "推定・前払い¥800"
     },
     {
       "name": "Gブリちゃん",
