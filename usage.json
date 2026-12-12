@@ -1,10 +1,35 @@
 {
-  "updated_at": "2026-12-12T12:09:00+09:00",
+  "updated_at": "2026-12-12T13:33:07+09:00",
   "items": [
-    {"name": "アリちゃん", "service": "Muse", "used_percent": 22, "reset": "12/15 19:40"},
-    {"name": "はちちゃん", "service": "ChatGPT", "used_percent": 0, "reset": "1/11 09:43"},
-    {"name": "セミちゃん", "service": "Grok", "used_percent": 6, "reset": "12/18 07:45"},
-    {"name": "クマバチちゃん", "service": "Gemini", "used_percent": null, "reset": "無料枠"},
-    {"name": "Gブリちゃん", "service": "Claude", "used_percent": null, "reset": "未加入"}
+    {
+      "name": "アリちゃん",
+      "service": "Muse",
+      "used_percent": 25,
+      "reset": "12/15 19:40"
+    },
+    {
+      "name": "はちちゃん",
+      "service": "ChatGPT",
+      "used_percent": 0,
+      "reset": "1/11 13:25"
+    },
+    {
+      "name": "セミちゃん",
+      "service": "Grok",
+      "used_percent": 0,
+      "reset": "12/17 22:45"
+    },
+    {
+      "name": "クマバチちゃん",
+      "service": "Gemini",
+      "used_percent": null,
+      "reset": "前払い済み"
+    },
+    {
+      "name": "Gブリちゃん",
+      "service": "Claude",
+      "used_percent": null,
+      "reset": "Pro加入済み"
+    }
   ]
 }
