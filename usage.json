@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T06:52:06+09:00",
+  "updated_at": "2026-12-13T08:27:07+09:00",
   "items": [
     {
       "name": "アリちゃん",
       "service": "Muse",
-      "used_percent": 39,
+      "used_percent": 42,
       "reset": "12/15 19:40"
     },
     {
@@ -28,8 +28,8 @@
     {
       "name": "Gブリちゃん",
       "service": "Claude",
-      "used_percent": null,
-      "reset": "Pro加入済み"
+      "used_percent": 0,
+      "reset": "12/20 02:00"
     }
   ]
 }
