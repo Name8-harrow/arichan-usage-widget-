@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-14T10:36:28+09:00",
+  "updated_at": "2026-12-14T16:35:56+09:00",
   "items": [
     {
       "name": "アリちゃん",
       "service": "Muse",
-      "used_percent": 56,
+      "used_percent": 60,
       "reset": "12/15 19:40"
     },
     {
       "name": "はちちゃん",
       "service": "ChatGPT",
-      "used_percent": 2,
+      "used_percent": 3,
       "reset": "1/11 13:25"
     },
     {
