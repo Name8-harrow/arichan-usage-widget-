@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:36:24+09:00",
+  "updated_at": "2026-12-20T05:08:19+09:00",
   "items": [
     {
       "name": "アリちゃん",
@@ -28,8 +28,8 @@
     {
       "name": "Gブリちゃん",
       "service": "Claude",
-      "used_percent": 8,
-      "reset": "12/20 02:00"
+      "used_percent": 0,
+      "reset": "12/27 02:00"
     }
   ]
 }
