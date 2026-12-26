@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T22:15:05+09:00",
+  "updated_at": "2026-12-26T22:10:02+09:00",
   "items": [
     {
       "name": "アリちゃん",
       "service": "Muse",
-      "used_percent": 36,
+      "used_percent": 37,
       "reset": "12/29 21:59"
     },
     {
@@ -16,7 +16,7 @@
     {
       "name": "セミちゃん",
       "service": "Grok",
-      "used_percent": 0,
+      "used_percent": 2,
       "reset": "1/1 07:45"
     },
     {
