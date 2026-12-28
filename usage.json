@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-27T23:15:00+09:00",
+  "updated_at": "2026-12-28T21:59:00+09:00",
   "items": [
     {
       "name": "アリちゃん",
       "service": "Muse",
-      "used_percent": 41,
+      "used_percent": 44,
       "reset": "12/29 21:59"
     },
     {
       "name": "はちちゃん",
       "service": "ChatGPT",
-      "used_percent": 7,
+      "used_percent": 8,
       "reset": "1/11 13:25"
     },
     {
       "name": "セミちゃん",
       "service": "Grok",
-      "used_percent": 5,
+      "used_percent": 10,
       "reset": "1/1 07:45"
     },
     {
       "name": "クマバチちゃん",
       "service": "Gemini",
-      "used_percent": 15.4,
+      "used_percent": 15.6,
       "reset": "推定・前払い¥800"
     },
     {
